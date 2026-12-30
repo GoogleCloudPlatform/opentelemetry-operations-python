@@ -455,9 +455,9 @@ frozenlist==1.8.0 \
     # via
     #   aiohttp
     #   aiosignal
-google-adk==1.31.1 \
-    --hash=sha256:8f5d9c67c9a87832c2fe581bd4b1248dddf8964c98351a38e2663f0999bc7209 \
-    --hash=sha256:e56416264f62e931709da6262bc9fe05140faeb7a889a2fe8f5684617e8a05c3
+google-adk==2.5.0 \
+    --hash=sha256:55b88cac9d5072d511fd3224e5f334e57fb2b0ae567507e531e03fdfb60c82c2 \
+    --hash=sha256:d247ca3639921a54a86feb797a88d08c1d2c9a60c3f5ff2805e49beb29a9cb8d
     # via adk-sql-agent
 google-api-core==2.30.3 \
     --hash=sha256:a85761ba72c444dad5d611c2220633480b2b6be2521eca69cca2dbb3ffd6bfe8 \
